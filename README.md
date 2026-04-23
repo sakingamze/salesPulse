@@ -1,51 +1,61 @@
-# SalesPulse - Bölgesel Satış Karar Sistemi
+# SalesPulse - Veri Tabanlı Satış Analiz ve Karar Sistemi
 
-Bu proje, şehir ve ürün bazlı satış verilerini analiz ederek işletmeler için karar önerileri üretir.
+Bu proje, şehir, ürün ve fiyat segmenti bazlı satış verilerini analiz ederek işletmeler için veri tabanlı kararlar üreten bir sistemdir.
+
+## Proje Amacı
+
+Satış verilerini analiz ederek:
+- kârlılığı artırmaya yönelik içgörüler üretmek
+- stok risklerini tespit etmek
+- kampanya performansını değerlendirmek
+- segment bazlı satış davranışlarını anlamak
 
 ## Özellikler
 
-- Satış ve kâr analizi
-- Ürün performans değerlendirme
-- Otomatik karar üretimi
-- Metin tabanlı rapor oluşturma
+- Veri temizleme ve hazırlama
+- Satış ve kârlılık analizi
+- Kampanya etkisi analizi
+- Fiyat segmenti karşılaştırması (Ekonomik, Orta, Premium)
+- Stok riski tespiti
+- Otomatik içgörü üretimi
+- Aksiyon önerileri
+- Grafik çıktıları
 
-## Kullanılan Teknolojiler
+## Üretilen Analizler
 
-- Python
-- pandas
+- Kampanyalı ve kampanyasız satış performansı karşılaştırması
+- Segment bazlı satış ve kârlılık analizi
+- Yüksek satış ancak düşük kâr getiren ürünlerin tespiti
+- Stok riski olan ürünlerin belirlenmesi
+- Otomatik oluşturulan iş içgörüleri ve öneriler
 
 ## Proje Yapısı
 
 salesPulse/
-│
-├── data/
-│   └── sales.csv
-├── output/
-│   └── report.txt
+├── data/               # Satış verisi (CSV)
+├── output/             # Grafik ve rapor çıktıları
 ├── src/
 │   ├── analysis.py
 │   ├── data_loader.py
 │   ├── decision_engine.py
+│   ├── visualization.py
 │   └── report.py
-├── main.py
-└── README.md
+└── main.py
 
 ## Nasıl Çalıştırılır
 
-pip install pandas
+pip install pandas matplotlib
 python main.py
 
-## Örnek Çıktı
+## Kullanılan Teknolojiler
 
-- Ankara - Telefon: Yüksek kâr → stok artır
-- İstanbul - Laptop: Düşük satış → kampanya yap
+- Python
+- Pandas
+- Matplotlib
 
-## Amaç
+## Örnek İçgörüler
 
-Bu sistem, satış verilerini analiz ederek işletmelere:
-
-- hangi ürünü öne çıkarması gerektiğini
-- hangi üründe kampanya yapması gerektiğini
-- hangi ürünün stokunun artırılması gerektiğini
-
-belirlemekte yardımcı olur.
+- Kampanyalı ürünler daha yüksek satış ortalaması üretmektedir
+- Premium segment düşük satış hacmine rağmen yüksek kârlılık sağlamaktadır
+- Ekonomik segment yüksek satış hacmi üretmekte ancak marj düşüktür
+- Belirli ürünlerde stok riski oluşmaktadır

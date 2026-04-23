@@ -1,11 +1,38 @@
-city,region,product,category,quantity,price,cost,current_stock,min_stock,date
-Istanbul,Marmara,Telefon,Elektronik,5,20000,15000,12,10,2024-01-10
-Istanbul,Marmara,Kulaklik,Elektronik,20,500,200,80,30,2024-01-11
-Ankara,IcAnadolu,Telefon,Elektronik,2,21000,15000,4,8,2024-01-12
-Izmir,Ege,Laptop,Elektronik,1,30000,25000,15,5,2024-01-13
-Antalya,Akdeniz,Kulaklik,Elektronik,3,500,200,6,10,2024-01-15
-Bursa,Marmara,Mouse,Elektronik,15,300,120,100,20,2024-01-16
-Adana,Akdeniz,Klavye,Elektronik,4,700,300,9,10,2024-01-18
-Istanbul,Marmara,Laptop,Elektronik,2,32000,26000,3,6,2024-02-01
-Ankara,IcAnadolu,Kulaklik,Elektronik,12,550,200,50,20,2024-02-02
-Izmir,Ege,Telefon,Elektronik,4,20500,15000,7,8,2024-02-03
+city,region,product,category,sub_category,brand,price_segment,quantity,price,cost,current_stock,min_stock,is_campaign,season,date
+Istanbul,Marmara,iPhone 13,Elektronik,Telefon,Apple,Premium,8,32000,26000,15,10,True,Yaz,2024-06-10
+Istanbul,Marmara,Samsung S23,Elektronik,Telefon,Samsung,Premium,5,28000,23000,12,8,False,Yaz,2024-06-12
+Ankara,Ic Anadolu,Lenovo IdeaPad,Elektronik,Laptop,Lenovo,Orta,6,18000,14000,10,6,True,Yaz,2024-06-11
+Izmir,Ege,MacBook Air,Elektronik,Laptop,Apple,Premium,3,35000,29000,7,5,False,Yaz,2024-06-13
+Bursa,Marmara,JBL Tune 510BT,Elektronik,Kulaklik,JBL,Orta,15,1200,600,50,20,True,Yaz,2024-06-14
+Antalya,Akdeniz,Logitech G305,Elektronik,Mouse,Logitech,Orta,10,900,400,40,15,False,Yaz,2024-06-15
+Adana,Akdeniz,HP Pavilion,Elektronik,Laptop,HP,Orta,4,20000,16000,9,6,False,Yaz,2024-06-16
+Istanbul,Marmara,Airfryer XXL,Ev,Yemek,Phiilips,Orta,12,4500,2500,30,10,True,Yaz,2024-06-17
+Ankara,Ic Anadolu,Robot Supurge,Ev,Temizlik,Xiaomi,Premium,7,9000,6000,14,8,False,Yaz,2024-06-18
+Izmir,Ege,Kahve Makinesi,Ev,Mutfak,Delonghi,Premium,5,8000,5000,11,6,True,Yaz,2024-06-19
+Bursa,Marmara,Blender Seti,Ev,Mutfak,Arzum,Orta,9,1500,800,25,10,False,Yaz,2024-06-20
+Antalya,Akdeniz,Sac Duzlestirici,Kisisel Bakim,Elektrik,Babyliss,Orta,6,1200,600,18,7,True,Yaz,2024-06-21
+Adana,Akdeniz,Epilator,Kisisel Bakim,Elektrik,Braun,Premium,4,3000,2000,10,5,False,Yaz,2024-06-22
+Istanbul,Marmara,Cilt Bakim Seti,Kisisel Bakim,Cilt,Nivea,Orta,11,900,400,22,8,True,Yaz,2024-06-23
+Ankara,Ic Anadolu,Parfum,Kisisel Bakim,Kozmetik,Chanel,Premium,3,7000,4000,8,4,False,Yaz,2024-06-24
+Izmir,Ege,Kadin Spor Ayakkabi,Moda,Ayakkabi,Nike,Premium,10,3500,2000,20,10,True,Yaz,2024-06-25
+Bursa,Marmara,Erkek Tisort,Moda,Giyim,LC Waikiki,Ekonomik,20,300,120,60,20,True,Yaz,2024-06-26
+Antalya,Akdeniz,Canta,Moda,Aksesuar,Zara,Orta,7,2000,1200,18,8,False,Yaz,2024-06-27
+Adana,Akdeniz,Sweatshirt,Moda,Giyim,H&M,Orta,9,800,400,25,10,True,Yaz,2024-06-28
+Istanbul,Marmara,MacBook Air,Elektronik,Laptop,Apple,Premium,2,36000,30000,5,5,False,Yaz,2024-07-01
+Ankara,Ic Anadolu,Samsung S23,Elektronik,Telefon,Samsung,Premium,6,27000,22000,10,8,True,Yaz,2024-07-02
+Izmir,Ege,iPhone 13,Elektronik,Telefon,Apple,Premium,4,31000,25000,9,10,False,Yaz,2024-07-03
+Bursa,Marmara,Robot Supurge,Ev,Temizlik,Xiaomi,Premium,3,9200,6000,6,8,False,Yaz,2024-07-04
+Antalya,Akdeniz,Airfryer XXL,Ev,Mutfak,Phiilips,Orta,5,4600,2600,12,10,True,Yaz,2024-07-05
+Adana,Akdeniz,Kadin Spor Ayakkabi,Moda,Ayakkabi,Nike,Premium,6,3400,2000,10,10,False,Yaz,2024-07-06
+Istanbul,Marmara,iPhone 13,Elektronik,Telefon,Apple,Premium,6,31500,26000,10,10,False,Ilkbahar,2024-05-10
+Ankara,Ic Anadolu,Samsung S23,Elektronik,Telefon,Samsung,Premium,4,27500,22000,9,8,True,Ilkbahar,2024-05-11
+Izmir,Ege,MacBook Air,Elektronik,Laptop,Apple,Premium,2,34000,29000,6,5,False,Ilkbahar,2024-05-12
+Bursa,Marmara,JBL Tune 510BT,Elektronik,Kulaklik,JBL,Orta,12,1100,600,40,20,True,Ilkbahar,2024-05-13
+Antalya,Akdeniz,Airfryer XXL,Ev,Mutfak,Phiilips,Orta,7,4400,2500,20,10,False,Ilkbahar,2024-05-14
+Adana,Akdeniz,Robot Supurge,Ev,Temizlik,Xiaomi,Premium,5,8800,6000,10,8,True,Ilkbahar,2024-05-15
+Istanbul,Marmara,Kadin Spor Ayakkabi,Moda,Ayakkabi,Nike,Premium,8,3300,2000,15,10,True,Ilkbahar,2024-05-16
+Ankara,Ic Anadolu,Erkek Tisort,Moda,Giyim,LC Waikiki,Ekonomik,18,280,120,50,20,False,Ilkbahar,2024-05-17
+Izmir,Ege,Blender Seti,Ev,Mutfak,Arzum,Orta,6,1400,800,20,10,True,Ilkbahar,2024-05-18
+Bursa,Marmara,Parfum,Kisisel Bakim,Kozmetik,Chanel,Premium,2,6800,4000,6,4,False,Ilkbahar,2024-05-19
+Antalya,Akdeniz,Sac Duzlestirici,Kisisel Bakim,Elektrik,Babyliss,Orta,5,1100,600,15,7,True,Ilkbahar,2024-05-20
+Adana,Akdeniz,Epilator,Kisisel Bakim,Elektrik,Braun,Premium,3,2900,2000,8,5,False,Ilkbahar,2024-05-21

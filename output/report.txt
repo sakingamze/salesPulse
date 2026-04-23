@@ -1,9 +1,21 @@
 BOLGESEL KARAR RAPORU
 
-- Ankara - Telefon: Yüksek kâr → stok artır
-- Ankara - Telefon: Düşük satış → kampanya yap
-- Istanbul - Laptop: Yüksek kâr → stok artır
-- Istanbul - Laptop: Düşük satış → kampanya yap
-- Istanbul - Telefon: Yüksek kâr → stok artır
-- Izmir - Laptop: Düşük satış → kampanya yap
-- Izmir - Telefon: Yüksek kâr → stok artır
+- Adana - HP Pavilion: Yüksek kâr → stok artır
+- Adana - Robot Supurge: Yüksek kâr → stok artır
+- Ankara - Lenovo IdeaPad: Yüksek kâr → stok artır
+- Ankara - Robot Supurge: Yüksek kâr → stok artır
+- Ankara - Samsung S23: Yüksek kâr → stok artır
+- Antalya - Airfryer XXL: Yüksek kâr → stok artır
+- Bursa - JBL Tune 510BT: Yüksek kâr → stok artır
+- Bursa - Parfum: Düşük satış → kampanya yap
+- Istanbul - Airfryer XXL: Yüksek kâr → stok artır
+- Istanbul - Kadin Spor Ayakkabi: Yüksek kâr → stok artır
+- Istanbul - MacBook Air: Yüksek kâr → stok artır
+- Istanbul - MacBook Air: Düşük satış → kampanya yap
+- Istanbul - Samsung S23: Yüksek kâr → stok artır
+- Istanbul - iPhone 13: Yüksek kâr → stok artır
+- Istanbul - iPhone 13: Çok satıyor ama kâr düşük → fiyatı gözden geçir
+- Izmir - Kadin Spor Ayakkabi: Yüksek kâr → stok artır
+- Izmir - Kahve Makinesi: Yüksek kâr → stok artır
+- Izmir - MacBook Air: Yüksek kâr → stok artır
+- Izmir - iPhone 13: Yüksek kâr → stok artır
