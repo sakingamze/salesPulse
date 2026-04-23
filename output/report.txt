@@ -1,0 +1,9 @@
+BOLGESEL KARAR RAPORU
+
+- Ankara - Telefon: Yüksek kâr → stok artır
+- Ankara - Telefon: Düşük satış → kampanya yap
+- Istanbul - Laptop: Yüksek kâr → stok artır
+- Istanbul - Laptop: Düşük satış → kampanya yap
+- Istanbul - Telefon: Yüksek kâr → stok artır
+- Izmir - Laptop: Düşük satış → kampanya yap
+- Izmir - Telefon: Yüksek kâr → stok artır

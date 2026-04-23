@@ -1,0 +1,11 @@
+city,region,product,category,quantity,price,cost,current_stock,min_stock,date
+Istanbul,Marmara,Telefon,Elektronik,5,20000,15000,12,10,2024-01-10
+Istanbul,Marmara,Kulaklik,Elektronik,20,500,200,80,30,2024-01-11
+Ankara,IcAnadolu,Telefon,Elektronik,2,21000,15000,4,8,2024-01-12
+Izmir,Ege,Laptop,Elektronik,1,30000,25000,15,5,2024-01-13
+Antalya,Akdeniz,Kulaklik,Elektronik,3,500,200,6,10,2024-01-15
+Bursa,Marmara,Mouse,Elektronik,15,300,120,100,20,2024-01-16
+Adana,Akdeniz,Klavye,Elektronik,4,700,300,9,10,2024-01-18
+Istanbul,Marmara,Laptop,Elektronik,2,32000,26000,3,6,2024-02-01
+Ankara,IcAnadolu,Kulaklik,Elektronik,12,550,200,50,20,2024-02-02
+Izmir,Ege,Telefon,Elektronik,4,20500,15000,7,8,2024-02-03
