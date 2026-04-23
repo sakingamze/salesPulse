@@ -1,61 +1,73 @@
 # SalesPulse - Veri Tabanlı Satış Analiz ve Karar Sistemi
 
-Bu proje, şehir, ürün ve fiyat segmenti bazlı satış verilerini analiz ederek işletmeler için veri tabanlı kararlar üreten bir sistemdir.
+SalesPulse, satış verilerini analiz ederek işletmeler için veri odaklı kararlar üreten bir sistemdir. Proje; kârlılık analizi, stok riski tespiti, kampanya değerlendirmesi ve otomatik içgörü üretimi yaparak karar destek mekanizması sağlar.
 
 ## Proje Amacı
 
-Satış verilerini analiz ederek:
-- kârlılığı artırmaya yönelik içgörüler üretmek
-- stok risklerini tespit etmek
-- kampanya performansını değerlendirmek
-- segment bazlı satış davranışlarını anlamak
+Bu proje, satış verilerini işleyerek:
+- kârlılığı artırmaya yönelik aksiyonlar önermek
+- stok risklerini erken tespit etmek
+- kampanya performansını analiz etmek
+- fiyat segmentlerine göre müşteri davranışını anlamak
+
+amacıyla geliştirilmiştir.
 
 ## Özellikler
 
-- Veri temizleme ve hazırlama
+- Veri yükleme ve temizleme
 - Satış ve kârlılık analizi
 - Kampanya etkisi analizi
-- Fiyat segmenti karşılaştırması (Ekonomik, Orta, Premium)
+- Fiyat segmenti bazlı karşılaştırma
 - Stok riski tespiti
 - Otomatik içgörü üretimi
-- Aksiyon önerileri
-- Grafik çıktıları
+- Aksiyon öneri sistemi
+- Streamlit dashboard görselleştirmesi
 
 ## Üretilen Analizler
 
-- Kampanyalı ve kampanyasız satış performansı karşılaştırması
+- Kampanyalı ve kampanyasız satış karşılaştırması
 - Segment bazlı satış ve kârlılık analizi
 - Yüksek satış ancak düşük kâr getiren ürünlerin tespiti
-- Stok riski olan ürünlerin belirlenmesi
-- Otomatik oluşturulan iş içgörüleri ve öneriler
+- Stok riski taşıyan ürünlerin belirlenmesi
+- Bölgesel satış ve kâr dağılımı
+- Otomatik oluşturulan iş içgörüleri
 
 ## Proje Yapısı
 
 salesPulse/
-├── data/               # Satış verisi (CSV)
-├── output/             # Grafik ve rapor çıktıları
+├── data/
+├── output/
 ├── src/
 │   ├── analysis.py
 │   ├── data_loader.py
 │   ├── decision_engine.py
 │   ├── visualization.py
 │   └── report.py
-└── main.py
+├── app.py
+├── main.py
+├── .gitignore
+└── README.md
 
 ## Nasıl Çalıştırılır
 
-pip install pandas matplotlib
-python main.py
+pip install pandas matplotlib streamlit  
+python main.py  
+python -m streamlit run app.py
 
 ## Kullanılan Teknolojiler
 
 - Python
 - Pandas
 - Matplotlib
+- Streamlit
 
 ## Örnek İçgörüler
 
-- Kampanyalı ürünler daha yüksek satış ortalaması üretmektedir
-- Premium segment düşük satış hacmine rağmen yüksek kârlılık sağlamaktadır
-- Ekonomik segment yüksek satış hacmi üretmekte ancak marj düşüktür
-- Belirli ürünlerde stok riski oluşmaktadır
+- Kampanyalı ürünler daha yüksek satış ortalamasına sahiptir  
+- Premium segment düşük hacimde satış yapmasına rağmen yüksek kârlılık sağlar  
+- Ekonomik segment yüksek satış hacmi üretir ancak marj düşüktür  
+- Bazı ürünlerde stok riski oluşmaktadır ve müdahale gerektirir  
+
+## Sonuç
+
+SalesPulse, satış verilerini sadece analiz etmekle kalmaz, aynı zamanda anlamlı içgörüler ve uygulanabilir aksiyonlar üreterek karar süreçlerini destekler.
